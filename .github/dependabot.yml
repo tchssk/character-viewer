@@ -6,6 +6,10 @@ updates:
       npm:
         patterns:
           - '*'
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - '*'
     schedule:
       interval: "daily"
     ignore:
